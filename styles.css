@@ -1,0 +1,49 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+
+body{
+    display: grid;
+    grid-template-rows: repeat(1fr,2);
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    min-height: 100vh;
+}
+
+h1{
+    font-size: 40px;
+}
+form{
+    padding: 0.3rem;
+}
+
+input{
+    padding:10px;
+    font-size: 20px;
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px;
+    font-size: 25px;
+}
+
+li::before{
+    content: "*"
+}
+
+ul{
+    list-style-type:circle
+}
+
+
+button{
+    padding:5px 10px;
+    margin-left:150px;
+}
